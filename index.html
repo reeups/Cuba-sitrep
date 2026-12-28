@@ -48,6 +48,3 @@ header{display:flex;justify-content:space-between;align-items:center;padding:18p
 const clock=()=>document.getElementById('clock').textContent=new Intl.DateTimeFormat([], {hour:'2-digit',minute:'2-digit',second:'2-digit'}).format(new Date());
 clock();setInterval(clock,1000);
 document.getElementById('refresh').addEventListener('click',()=>{document.getElementById('updated').textContent='OPENED '+new Intl.DateTimeFormat([], {hour:'2-digit',minute:'2-digit',second:'2-digit'}).format(new Date());});
-document.getElementById('openx').addEventListener('click',()=>window.open('https://x.com/cubasitrep/status/2136733990287466952','_blank','noopener'));
-</script>
-</body></html>
