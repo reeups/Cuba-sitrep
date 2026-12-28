@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090e14"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>CUBA SITREP // Monitor</title>
+<style>
+:root{color-scheme:dark;--bg:#080d13;--panel:#101923;--line:#253342;--muted:#8fa0b1;--red:#f04b55;--amber:#e8b65a;--green:#65c99b;--white:#e9f0f6}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#18283a 0,transparent 48%),var(--bg);color:var(--white);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:env(safe-area-inset-top) 14px calc(24px + env(safe-area-inset-bottom))}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 2px 14px;border-bottom:1px solid var(--line)}.eyebrow{font:700 10px/1.4 ui-monospace,monospace;letter-spacing:.18em;color:var(--muted)}h1{font:800 22px/1.1 ui-monospace,monospace;letter-spacing:.05em;margin:5px 0}.live{color:#ff7a80;border:1px solid #71333a;background:#2b1419;border-radius:4px;padding:5px 8px;font:700 10px ui-monospace,monospace;letter-spacing:.1em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:14px 0}.tile,.panel{background:linear-gradient(145deg,#121d28,#0d151e);border:1px solid var(--line);border-radius:9px;padding:13px}.tile small,.panel small{display:block;color:var(--muted);font:700 9px ui-monospace,monospace;letter-spacing:.13em}.tile strong{display:block;font:700 14px ui-monospace,monospace;margin-top:7px}.status{color:var(--amber)}.wide{grid-column:1/-1}.section{display:flex;justify-content:space-between;align-items:center;margin:20px 2px 9px}.section h2{font:700 12px ui-monospace,monospace;letter-spacing:.14em;margin:0}.stamp{color:var(--muted);font:10px ui-monospace,monospace}.feed{display:grid;gap:8px}.item{padding:12px;border:1px solid var(--line);border-radius:8px;background:#0d151e}.item a{color:var(--white);text-decoration:none;font-weight:650}.item a:active{color:var(--amber)}.meta{color:var(--muted);font:10px ui-monospace,monospace;margin-top:6px}.tag{display:inline-block;color:var(--amber);font:700 9px ui-monospace,monospace;letter-spacing:.1em;margin-bottom:5px}.actions{display:flex;gap:8px;margin:12px 0}.btn{flex:1;background:#172432;border:1px solid #34495c;color:var(--white);padding:11px 8px;border-radius:7px;font-weight:700}.btn.primary{background:#35171c;border-color:#77363d;color:#ff9da2}.note{color:var(--muted);font-size:11px;margin:14px 2px}.sources{display:grid;grid-template-columns:1fr 1fr;gap:8px}.sources a{color:#b8c8d8;text-decoration:none;border:1px solid var(--line);padding:10px;border-radius:7px;background:#0d151e;font:11px ui-monospace,monospace}.footer{border-top:1px solid var(--line);margin-top:20px;padding-top:12px;color:var(--muted);font:10px ui-monospace,monospace}
+</style>
+</head>
+<body>
+<header><div><div class="eyebrow">OPEN-SOURCE MONITORING // CARIBBEAN</div><h1>CUBA SITREP</h1><div class="eyebrow">SITUATION AWARENESS DASHBOARD</div></div><div class="live">● MONITOR</div></header>
+<div class="grid">
+ <div class="tile"><small>MONITOR STATUS</small><strong class="status">READY · MANUAL REFRESH</strong></div>
+ <div class="tile"><small>LOCAL TIME</small><strong id="clock">--:--:--</strong></div>
+ <div class="tile wide"><small>ASSESSMENT</small><strong>VERIFY DEVELOPMENTS THROUGH MULTIPLE SOURCES</strong><div class="meta">No unverified event is automatically treated as confirmed.</div></div>
+</div>
+<div class="section"><h2>NEWS & DEVELOPMENTS</h2><span class="stamp" id="updated">NOT YET LOADED</span></div>
+<div class="actions"><button class="btn primary" id="refresh">↻ REFRESH FEEDS</button><button class="btn" id="openx">OPEN X SITREP</button></div>
+<div class="feed" id="feed">
+ <div class="item"><span class="tag">SOURCE FEED</span><br><a href="https://www.reuters.com/world/americas/" target="_blank" rel="noopener">Reuters · Americas</a><div class="meta">Open latest regional reporting</div></div>
+ <div class="item"><span class="tag">SOURCE FEED</span><br><a href="https://apnews.com/hub/cuba" target="_blank" rel="noopener">Associated Press · Cuba</a><div class="meta">Independent reporting and updates</div></div>
+ <div class="item"><span class="tag">SOURCE FEED</span><br><a href="https://www.southcom.mil/News/" target="_blank" rel="noopener">U.S. Southern Command · News</a><div class="meta">Official U.S. military releases</div></div>
+ <div class="item"><span class="tag">SOURCE FEED</span><br><a href="https://www.state.gov/countries-areas/cuba/" target="_blank" rel="noopener">U.S. Department of State · Cuba</a><div class="meta">Official diplomatic and travel information</div></div>
+ <div class="item"><span class="tag">SOURCE FEED</span><br><a href="https://www.cubasi.cu/" target="_blank" rel="noopener">CubaSí</a><div class="meta">Cuban media perspective; verify independently</div></div>
+ <div class="item"><span class="tag">SOURCE FEED</span><br><a href="https://www.bbc.com/news/topics/c2vdnvdg6xxt" target="_blank" rel="noopener">BBC · Cuba coverage</a><div class="meta">International reporting</div></div>
+</div>
+<div class="section"><h2>PRIORITY WATCHLIST</h2><span class="stamp">TRACK & VERIFY</span></div>
+<div class="grid">
+ <div class="tile"><small>01 / DIPLOMATIC</small><strong>Government statements</strong></div>
+ <div class="tile"><small>02 / SECURITY</small><strong>Official military releases</strong></div>
+ <div class="tile"><small>03 / REGIONAL</small><strong>Caribbean responses</strong></div>
+ <div class="tile"><small>04 / CIVILIAN</small><strong>Travel & safety notices</strong></div>
+</div>
+<div class="section"><h2>PRIMARY SOURCES</h2></div>
+<div class="sources">
+<a href="https://www.southcom.mil/News/" target="_blank" rel="noopener">SOUTHCOM ↗</a>
+<a href="https://www.defense.gov/News/" target="_blank" rel="noopener">DOD ↗</a>
+<a href="https://www.state.gov/" target="_blank" rel="noopener">STATE DEPT ↗</a>
+<a href="https://www.whitehouse.gov/briefings-statements/" target="_blank" rel="noopener">WHITE HOUSE ↗</a>
+</div>
+<p class="note">This dashboard links to live publisher pages; it does not scrape or independently verify breaking claims. Refreshing updates the timestamp, not the publishers' pages. For urgent safety decisions, rely on official government alerts.</p>
+<div class="footer">CUBA SITREP // OSINT DASHBOARD<br>BUILT FOR PERSONAL SITUATIONAL AWARENESS</div>
+<script>
+const clock=()=>document.getElementById('clock').textContent=new Intl.DateTimeFormat([], {hour:'2-digit',minute:'2-digit',second:'2-digit'}).format(new Date());
+clock();setInterval(clock,1000);
+document.getElementById('refresh').addEventListener('click',()=>{document.getElementById('updated').textContent='OPENED '+new Intl.DateTimeFormat([], {hour:'2-digit',minute:'2-digit',second:'2-digit'}).format(new Date());});
+document.getElementById('openx').addEventListener('click',()=>window.open('https://x.com/cubasitrep/status/2136733990287466952','_blank','noopener'));
+</script>
+</body></html>
